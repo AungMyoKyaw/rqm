@@ -3,28 +3,42 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Random Quote Machine</title>
-    <meta name="description" content="Random Quote Generator">
-    <meta name="author" content="Aung Myo Kyaw">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.1/animate.min.css">
-    <script type="text/javascript" src="js/index.js"></script>
+    <meta name="description" content="Random Quote Generator - Fetch inspiring quotes and share them on Twitter">
+    <meta name="author" content="Aung Myo Kyaw">
+    <meta name="theme-color" content="#44AF28">
+    <title>Random Quote Machine</title>
+    <!-- jQuery 3.7.1 with SRI -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- Animate.css 4.1.1 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script type="text/javascript" src="js/index.js" defer></script>
     <link rel="stylesheet" type="text/css" href="css/style.css">
 </head>
 
 <body>
-    <a href="https://github.com/AungMyoKyaw/rqm" class="folkme" target="_blank">
-        <img src="https://s3.amazonaws.com/github/ribbons/forkme_left_orange_ff7600.png" alt="forkme">
-    </a>
-    <div class="container">
-        <h1><a href="">Random Quote Machine</a></h1>
-        <p id="quote"></p>
-        <p id="author"></p>
-        <input type="button" id="new" value="New Quote">
-        <input type="button" id="tweet" value="Tweet">
-        <p class="credit">By Aung Myo Kyaw</p>
-    </div>
+    <header>
+        <a href="https://github.com/AungMyoKyaw/rqm" class="folkme" target="_blank" rel="noopener noreferrer"
+            aria-label="View source on GitHub">
+            <img src="https://s3.amazonaws.com/github/ribbons/forkme_left_orange_ff7600.png"
+                alt="Fork me on GitHub" width="149" height="149">
+        </a>
+    </header>
+    <main class="container" role="main">
+        <h1><a href="/">Random Quote Machine</a></h1>
+        <blockquote>
+            <p id="quote" aria-live="polite"></p>
+            <footer><cite id="author" aria-live="polite"></cite></footer>
+        </blockquote>
+        <div class="button-group">
+            <button type="button" id="new" aria-label="Get a new random quote">New Quote</button>
+            <button type="button" id="tweet" aria-label="Share quote on Twitter">Tweet</button>
+        </div>
+        <p class="credit">By <a href="https://aungmyokyaw.com" target="_blank" rel="noopener noreferrer">Aung Myo Kyaw</a></p>
+    </main>
 </body>
 
 </html>

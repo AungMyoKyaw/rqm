@@ -6,52 +6,124 @@
   -moz-transform: translate(-50%, -50%);
   -ms-transform: translate(-50%, -50%);
   -o-transform: translate(-50%, -50%);
-  transform: translate(-50%, -50%); }
+  transform: translate(-50%, -50%);
+  max-width: 90%;
+  width: 600px;
+}
 
 h1 {
   text-align: center;
   color: #44AF28;
-  font-family: san-serif; }
-  h1 a {
-    text-decoration: none; }
+  font-family: sans-serif;
+}
 
-p, p.credit, input {
+h1 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+blockquote {
+  margin: 1.5em 0;
+  padding: 0;
+}
+
+p, p.credit, button {
   text-align: center;
   color: #1980C6;
   font-size: 1.5em;
-  font-weight: bold; }
-  p#quote, input#quote {
-    font-weight: bolder; }
+  font-weight: bold;
+}
 
-p.credit, input.credit {
+p#quote {
+  font-weight: bolder;
+}
+
+cite#author {
+  display: block;
+  text-align: center;
+  color: #666;
+  font-size: 1.2em;
+  font-style: normal;
+  margin-top: 0.5em;
+}
+
+p.credit {
   font-variant: small-caps;
-  font-size: 1em; }
+  font-size: 1em;
+}
 
-input {
+p.credit a {
+  color: #1980C6;
+  text-decoration: none;
+}
+
+p.credit a:hover {
+  text-decoration: underline;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
+  margin-top: 1em;
+}
+
+button {
   display: block;
   margin-left: auto;
   margin-right: auto;
   margin-bottom: .3em;
-  padding: .5em;
+  padding: .5em 1.5em;
   border: solid;
   background-color: transparent;
-  border-color: green;
+  border-color: #44AF28;
   border-width: .2em;
-  color: green;
+  color: #44AF28;
   font-size: 1.1em;
+  font-weight: bold;
   border-radius: .4em;
-  cursor: pointer; }
-  input:focus {
-    outline: none; }
-  input:hover {
-    border-color: red; }
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: sans-serif;
+}
+
+button:focus {
+  outline: 2px solid #1980C6;
+  outline-offset: 2px;
+}
+
+button:hover {
+  border-color: #e74c3c;
+  color: #e74c3c;
+  background-color: rgba(231, 76, 60, 0.1);
+}
+
+button:active {
+  transform: scale(0.98);
+}
 
 a.folkme {
   display: none;
   position: fixed;
   top: 0;
   left: 0;
-  border: 0; }
-  @media only screen and (min-width: 64.0625em) {
-    a.folkme {
-      display: inline-block; } }
+  border: 0;
+}
+
+@media only screen and (min-width: 64.0625em) {
+  a.folkme {
+    display: inline-block;
+  }
+}
+
+@media (max-width: 480px) {
+  p, p.credit, button {
+    font-size: 1.2em;
+  }
+
+  .container {
+    width: 95%;
+    padding: 1em;
+  }
+}
